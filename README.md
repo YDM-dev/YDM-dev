@@ -9,7 +9,7 @@
   <a href="https://catkin-tithonia-084.notion.site/Dongmin-Yoon-2678e34482c980d19da0e0c9e324a520">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white" alt="Portfolio">
   </a>
-  <a href="https://jayden-note.tistory.com/">
+  <a href="https://98ehdals.tistory.com/category/Engineering">
     <img src="https://img.shields.io/badge/Tech_Blog-333333?style=flat-square&logo=tistory&logoColor=white" alt="Tech Blog">
   </a>
   <a href="https://doi.org/10.3390/electronics13193913">
