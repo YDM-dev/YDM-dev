@@ -6,6 +6,9 @@
 </p>
 
 <p align="center">
+  <a href="https://catkin-tithonia-084.notion.site/Dongmin-Yoon-2678e34482c980d19da0e0c9e324a520">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=notion&logoColor=white" alt="Portfolio">
+  </a>
   <a href="https://jayden-note.tistory.com/">
     <img src="https://img.shields.io/badge/Tech_Blog-333333?style=flat-square&logo=tistory&logoColor=white" alt="Tech Blog">
   </a>
@@ -49,13 +52,13 @@
 
 | Repository | Description |
 | :--- | :--- |
-| [RAPA_AEVDES](https://github.com/YDM-dev/RAPA_AEVDES) | Multimodal AI, Data Quality & Model Evaluation |
-| [ITRC](https://github.com/YDM-dev/itrc) | NLP, Clustering & Topic Modeling |
-| [Gimpo Youth Center](https://github.com/YDM-dev/gimpo-youth-center-analytics) | Data Engineering & Operational Analytics |
-| [LLM-BASIC](https://github.com/YDM-dev/LLM-BASIC) | NLP, Transformers & LLM Fundamentals |
+| [**RAPA_AEVDES**](https://github.com/YDM-dev/RAPA_AEVDES) | Multimodal AI, Data Quality & Model Evaluation |
+| [**ITRC**](https://github.com/YDM-dev/itrc) | NLP, Clustering & Topic Modeling |
+| [**Gimpo Youth Center**](https://github.com/YDM-dev/gimpo-youth-center-analytics) | Data Engineering & Operational Analytics |
+| [**LLM-BASIC**](https://github.com/YDM-dev/LLM-BASIC) | NLP, Transformers & LLM Fundamentals |
 
 ## Education & Research
 
-- Ajou University · Artificial Intelligence
+- Ajou University · Graduate Studies in Artificial Intelligence (2025)
 - [SCI(E) First-author Publication — Electronics (2024)](https://doi.org/10.3390/electronics13193913)
 - BK21 Outstanding Paper Award
